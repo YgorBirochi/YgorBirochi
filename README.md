@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/ygorbirochi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:ybirochi123456@gmail.com">
+  <a href="/cdn-cgi/l/email-protection#225b404b504d414a4b13101116171462454f434b4e0c414d4f">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://linktr.ee/YgorB" target="_blank">
@@ -26,9 +26,9 @@
 
 ## 🧑‍💻 Sobre mim
 
-Desenvolvedor com formação técnica pelo **SENAI-SP** e graduando em **Engenharia de Software pela FATEB**. Tenho experiência prática real em automação de processos, desenvolvimento web e integração com APIs REST — tudo construído dentro de um ambiente institucional real, não só em projetos acadêmicos.
+Desenvolvedor com formação técnica pelo **SENAI-SP** e graduando em **Engenharia de Software pela FATEB**. Tenho experiência prática real em automação de processos, desenvolvimento web e integração com APIs REST, tudo construído dentro de um ambiente institucional real, não só em projetos acadêmicos.
 
-Na **FATEB**, contribuí para eliminar filas presenciais na secretaria com um sistema de requerimentos online, implementei um chatbot de atendimento 24h com N8N e hoje atuo no desenvolvimento do novo site institucional usando Python, JavaScript e APIs REST.
+Na **FATEB**, contribuí para eliminar filas presenciais na secretaria um sistema de requerimentos online, implementei um chatbot de atendimento 24h com N8N e hoje atuo no desenvolvimento do novo site institucional usando Python, JavaScript e APIs REST.
 
 Gosto de projetos que resolvem problemas reais. Atualmente **buscando oportunidade de estágio em desenvolvimento de software**.
 
@@ -63,6 +63,21 @@ Gosto de projetos que resolvem problemas reais. Atualmente **buscando oportunida
 
 ## 🚀 Projetos em Destaque
 
+### 🍔 RoyalBurger *(Scrum Master + Desenvolvedor)*
+Sistema completo de hamburgueria desenvolvido em equipe — atuei como **líder de projeto (Scrum Master)** e participei da construção dos três sistemas: API, aplicativo mobile e plataforma web.
+- API REST em Python · Mobile e Web em JavaScript
+- Gestão de sprints, organização de tarefas e alinhamento da equipe
+- 🔗 [API](https://github.com/DimitriDiciocio/RoyalBurgerAPI) · [Mobile](https://github.com/DimitriDiciocio/RoyalBurgerMobile) · [Web](https://github.com/DimitriDiciocio/RoyalBurgerWeb)
+
+---
+
+### 🚗 Netcars *(Colaboração — Front-end)*
+Plataforma de catálogo de veículos desenvolvida em equipe. Fui responsável pela **colaboração no desenvolvimento da parte web**, trabalhando na interface e experiência do usuário.
+- Desenvolvido em JavaScript
+- 🔗 [Web](https://github.com/FelipeGoncales/Netcars) · [API](https://github.com/FelipeGoncales/Netcars_API)
+
+---
+
 ### 📚 BookWeb + BookWeb-API
 Sistema web completo de gerenciamento de livros com front-end em CSS/HTML e back-end em Python.
 - Interface web para cadastro e consulta de livros
@@ -86,25 +101,14 @@ Projeto de estudo aplicando os fundamentos do React.
 
 ---
 
-### 🍔 RoyalBurger *(colaboração)*
-Sistema completo de hamburgueria com API, mobile e web — projeto em equipe.
-- API em Python · Mobile e Web em JavaScript
-- 🔗 [API](https://github.com/DimitriDiciocio/RoyalBurgerAPI) · [Mobile](https://github.com/DimitriDiciocio/RoyalBurgerMobile) · [Web](https://github.com/DimitriDiciocio/RoyalBurgerWeb)
-
----
-
-### 🚗 Netcars *(colaboração)*
-Plataforma de catálogo de veículos desenvolvida em equipe.
-- 🔗 [Web](https://github.com/FelipeGoncales/Netcars) · [API](https://github.com/FelipeGoncales/Netcars_API)
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YgorBirochi&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YgorBirochi&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YgorBirochi&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YgorBirochi&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 </p>
+
+> 💡 *Se os cards não carregarem, [clique aqui para ver as stats](https://github-readme-stats.vercel.app/api?username=YgorBirochi)*
 
 ---
 
@@ -119,8 +123,18 @@ Plataforma de catálogo de veículos desenvolvida em equipe.
 
 ## 🏅 Certificações
 
-- 🔐 Privacidade e Proteção de Dados (LGPD)
-- 🤖 Ética na Inteligência Artificial
+- 🧠 Lógica de Programação — SENAI
+- 🌐 Web 3.0 — SENAI
+- 🤖 Fundamentos da Inteligência Artificial (Fluência IA) — SENAI
+- 💼 Empreender SENAI
+- 💻 Desvendando o ESG — SENAI
+- 🏭 Desvendando a Indústria 4.0 — SENAI
+- ☁️ Transformação Digital com Google Cloud — Cloud Digital Leader
+- 🔐 Por dentro da Segurança Cibernética — SENAI
+- 🤖 Ética na Inteligência Artificial — SENAI
+- 🔗 Desvendando a Blockchain — SENAI
+- 🛡️ Privacidade e Proteção de Dados (LGPD) — SENAI
+- ☁️ Implantação de Serviços em Nuvem — Microsoft AZ-900
 
 ---
 
@@ -135,12 +149,5 @@ Atuar como desenvolvedor contribuindo com soluções bem estruturadas, boas prá
 | Canal | Link |
 |---|---|
 | 💼 LinkedIn | [linkedin.com/in/ygorbirochi](https://www.linkedin.com/in/ygorbirochi/) |
-| 📧 Email | ybirochi123456@gmail.com |
+| 📧 Email | <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="50293239223f33383961626364656610373d31393c7e333f3d">[email&#160;protected]</a> |
 | 🌐 Linktree | [linktr.ee/YgorB](https://linktr.ee/YgorB) |
-| 📱 WhatsApp | [(18) 99188-9849](https://wa.me/5518991889849) |
-
----
-
-<p align="center">
-  <i>Obrigado pela visita! Se curtiu algum projeto, deixa uma ⭐ — ajuda muito!</i>
-</p>
