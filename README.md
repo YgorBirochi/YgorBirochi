@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/ygorbirochi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="/cdn-cgi/l/email-protection#225b404b504d414a4b13101116171462454f434b4e0c414d4f">
+  <a href="mailto:ybirochi123456@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://linktr.ee/YgorB" target="_blank">
@@ -26,9 +26,9 @@
 
 ## 🧑‍💻 Sobre mim
 
-Desenvolvedor com formação técnica pelo **SENAI-SP** e graduando em **Engenharia de Software pela FATEB**. Tenho experiência prática real em automação de processos, desenvolvimento web e integração com APIs REST, tudo construído dentro de um ambiente institucional real, não só em projetos acadêmicos.
+Desenvolvedor com formação técnica pelo **SENAI-SP** e graduando em **Engenharia de Software pela FATEB**. Tenho experiência prática real em automação de processos, desenvolvimento web e integração com APIs REST — tudo construído dentro de um ambiente institucional real, não só em projetos acadêmicos.
 
-Na **FATEB**, contribuí para eliminar filas presenciais na secretaria um sistema de requerimentos online, implementei um chatbot de atendimento 24h com N8N e hoje atuo no desenvolvimento do novo site institucional usando Python, JavaScript e APIs REST.
+Na **FATEB**, contribuí para eliminar filas presenciais na secretaria com um sistema de requerimentos online, implementei um chatbot de atendimento 24h com N8N e hoje atuo no desenvolvimento do novo site institucional usando Python, JavaScript e APIs REST.
 
 Gosto de projetos que resolvem problemas reais. Atualmente **buscando oportunidade de estágio em desenvolvimento de software**.
 
@@ -51,7 +51,7 @@ Gosto de projetos que resolvem problemas reais. Atualmente **buscando oportunida
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 ### Banco de Dados
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Firebird](https://img.shields.io/badge/SQL_Firebird-F40D12?style=flat-square&logo=interbase&logoColor=white)
 
 ### Automação & Ferramentas
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
@@ -104,11 +104,8 @@ Projeto de estudo aplicando os fundamentos do React.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YgorBirochi&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YgorBirochi&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+  <img src="https://streak-stats.demolab.com?user=YgorBirochi&theme=tokyonight&hide_border=true"/>
 </p>
-
-> 💡 *Se os cards não carregarem, [clique aqui para ver as stats](https://github-readme-stats.vercel.app/api?username=YgorBirochi)*
 
 ---
 
@@ -149,5 +146,5 @@ Atuar como desenvolvedor contribuindo com soluções bem estruturadas, boas prá
 | Canal | Link |
 |---|---|
 | 💼 LinkedIn | [linkedin.com/in/ygorbirochi](https://www.linkedin.com/in/ygorbirochi/) |
-| 📧 Email | <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="50293239223f33383961626364656610373d31393c7e333f3d">[email&#160;protected]</a> |
+| 📧 Email | [ybirochi123456@gmail.com](mailto:ybirochi123456@gmail.com) |
 | 🌐 Linktree | [linktr.ee/YgorB](https://linktr.ee/YgorB) |
